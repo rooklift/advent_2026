@@ -11,6 +11,8 @@ for c in ins:
 
 result = 0
 
+# Note: this breaks if no "o" in the input.
+
 result += counts.get("r", 0) * 6
 result += counts.get("o", 0) * 6 - 1
 result += counts.get("y", 0) * 6 - 1
