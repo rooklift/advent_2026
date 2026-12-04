@@ -10,13 +10,9 @@ def check_sub(line, sub):
 				return False
 	return True
 
-result = 0
-
 line = "".join(lines)
 
 for sub in range(1, len(line) + 1):
 	if check_sub(line, sub):
-		result += sub
+		print(sub)
 		break
-
-print(result)
