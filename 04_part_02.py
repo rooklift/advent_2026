@@ -17,8 +17,6 @@ line = "".join(lines)
 for sub in range(1, len(line) + 1):
 	if check_sub(line, sub):
 		result += sub
-		# print(sub, line)
 		break
-
 
 print(result)
