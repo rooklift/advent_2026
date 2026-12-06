@@ -31,7 +31,7 @@ def main(filename):
 	locations = dict()				# id -> (x,y)
 	to_place = set(conn.keys())		# id
 
-	square_length = len(conn) ** 0.5
+	square_length = int(len(conn) ** 0.5)
 
 	# Find any corner and put it at (0,0):
 
