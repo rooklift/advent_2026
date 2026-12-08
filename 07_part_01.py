@@ -42,11 +42,13 @@ def main(filename):
 				tag2 = tokens[5]
 
 				if tag1 in known and tag2 in known:
-
 					x1, y1 = known[tag1]
 					x2, y2 = known[tag2]
-
-					known[tag_to_place] = ((x1 + x2) // 2, (y1 + y2) // 2)
+					x_avg = (x1 + x2) / 2
+					x_avg = int(x_avg) if int(x_avg) == x_avg else x_avg
+					y_avg = (y1 + y2) / 2
+					y_avg = int(y_avg) if int(y_avg) == y_avg else y_avg
+					known[tag_to_place] = (x_avg, y_avg)
 					todo.discard(line)
 
 		if "SHOVEL" in known:
